@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "onlyblur",
+  "version": "${version}",
+  "name": "OnlyBlur",
+  "description": "Adds a rebindable key that instantly does E - F - E: opens the inventory, swaps the slot under the cursor with the offhand and closes the inventory, all in a single tick.",
+  "authors": [],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.onlyblur.OnlyBlurClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
